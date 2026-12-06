@@ -53,7 +53,7 @@ A Python-based utility for text processing, word and line counting, keyword sear
 
 ## 🧩 Problem Solving
 
-**184+ LeetCode Problems Solved**
+**300+ LeetCode Problems Solved**
 
 Continuously strengthening my Data Structures, Algorithms and coding skills.
 
