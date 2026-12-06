@@ -1,97 +1,69 @@
-# Hi, I'm Poojaa 👋
+# Hi, I'm Poojaa Thirunavukarasu 👋
 
-🎓 Computer Science & Engineering Student  
-💻 Java | Python | C | SQL  
-🧩 184+ LeetCode Problems  
-🔐 Interested in Cybersecurity, AI/ML & Software Development
+### B.E. Computer Science and Engineering Student | Developer | Problem Solver
+
+I'm a Computer Science student interested in building practical software solutions and exploring how technology can solve real-world problems.
+
+- 💻 **Languages:** Java, Python, C, SQL
+- 🌐 **Web Technologies:** HTML, CSS
+- 🧠 **Interests:** AI/ML, Software Development, Cybersecurity
+- 🧩 **Problem Solving:** 184+ LeetCode problems solved
+- 🚀 **Currently Working On:** TerraCarbon AI
 
 ---
 
 ## 👩‍💻 About Me
 
-I'm a Computer Science & Engineering student passionate about building
-practical solutions using software development, AI/ML and cybersecurity.
+- Interested in software development and AI-powered applications.
+- Enjoy building projects, learning new technologies and solving programming challenges.
+- Focused on improving Data Structures and Algorithms and practical development skills.
+- Always looking for opportunities to learn, collaborate and build meaningful solutions.
 
-I enjoy solving programming problems, exploring new technologies,
-and turning ideas into real-world projects.
+## 🛠️ Technical Skills
 
-Currently focused on strengthening my Data Structures & Algorithms,
-software development and problem-solving skills.
+**Programming:** Java · Python · C · SQL
 
----
+**Web Development:** HTML · CSS
 
-## 🛠️ Tech Stack
+**Tools & Libraries:** Git · GitHub · Pandas · NumPy · Matplotlib
 
-### Programming Languages
-- Java
-- Python
-- C
-- SQL
-
-### Technologies & Tools
-- Git & GitHub
-- NumPy
-- Pandas
-- Matplotlib
-- Seaborn
-- DBMS
-
-### Areas of Interest
-- Data Structures & Algorithms
-- Artificial Intelligence & Machine Learning
-- Cybersecurity
-- Software Development
-
----
+**Areas of Interest:** AI/ML · Cybersecurity · Software Engineering · DSA
 
 ## 🚀 Featured Projects
 
-### 🏥 HealthTwin AI
-An AI-powered preventive healthcare concept focused on personalized
-health insights, prediction and digital health simulation.
+### 🌱 TerraCarbon AI
+An observation-fitness-aware and uncertainty-propagating soil organic carbon mapping system using AI, remote sensing and geospatial analytics.
 
-### 🤖 AI-Powered DPR Quality Assessment
-An intelligent system designed to assess DPR quality, identify
-potential risks and provide explainable recommendations.
+*Major project — under development.*
+
+### 📊 AI-Powered DPR Quality Assessment & Risk Prediction
+An AI-based system designed to assess Detailed Project Report quality through requirement extraction, completeness checks, consistency analysis and risk prediction.
+
+### 🏥 HealthTwin AI
+A preventive healthcare digital twin prototype focused on personalized health insights and health data simulation.
 
 ### 📄 Text File Analyzer
-A Python-based text analysis project for processing text files
-and extracting useful information through automated analysis.
+A Python-based utility for text processing, word and line counting, keyword searching and text-to-speech functionality.
 
----
+## 💼 Experience
+
+- Java Full Stack Intern — IDM Techpark
+- Virtual Java Intern — Tech Vedhu
+- Cyber Security Intern — Codec Technologies
 
 ## 🧩 Problem Solving
 
-🔥 **184+ LeetCode Problems Solved**
+**184+ LeetCode Problems Solved**
 
-Currently strengthening my problem-solving skills through
-Data Structures & Algorithms.
+Continuously strengthening my Data Structures, Algorithms and coding skills.
 
----
+## 🌐 Connect With Me
 
-## 📜 Certifications & Internships
-
-- Java Internship
-- Cybersecurity Internship
-- Java Full Stack Internship
-- Python fundamentals-certification
+- **Portfolio:** https://pooj347.github.io/poojaa-techfolio/
+- **LinkedIn:** https://www.linkedin.com/in/poojaa-thirunavukarasu/
+- **GitHub:** https://github.com/pooj347
+- **Email:** stpoojaa@gmail.com
 
 ---
 
-## 📊 GitHub Goals
-
-- Build and maintain real-world projects
-- Contribute to open-source projects
-- Strengthen DSA and competitive programming skills
-- Explore AI/ML and cybersecurity
-- Continuously learn and improve
-
----
-
-## 🤝 Connect With Me
-
-🔗 LinkedIn-www.linkedin.com/in/poojaa-thirunavukarasu
-
----
-
-⭐ Thanks for visiting my profile!
+*Beyond Code. — Building ideas into practical solutions.*
